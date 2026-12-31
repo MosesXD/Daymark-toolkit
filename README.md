@@ -16,7 +16,7 @@ Choose a project type, page count, complexity, optional add-ons, and an hourly p
 ## Development setup
 - Use a current Node.js LTS release.
 - No package installation is required for the estimator's unit tests; they use Node's built-in test runner.
-- Run all estimator tests: `node --test tests/*.test.mjs`.
+- Run all estimator tests: `node --test tests/*.test.cjs tests/*.test.mjs`.
 - Check estimator script syntax: `node --check estimator-core.js && node --check estimator.js`.
 - Open `index.html` or `project-estimator.html` in a modern browser for local manual review.
 - Keep calculation rules in `estimator-core.js`; keep DOM events and presentation in `estimator.js`; keep visual styling in `estimator.css`.
